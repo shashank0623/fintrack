@@ -1,0 +1,44 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 192 192">
+
+  <rect
+    width="192" height="192"
+    rx="36"
+    fill="#059669"
+  />
+
+  
+  <rect
+    x="41" y="56"
+    width="110" height="84"
+    rx="14"
+    fill="none"
+    stroke="white"
+    stroke-width="8"
+  />
+
+  <path
+    d="M45 57 L122 36 Q140 32 140 56"
+    fill="none"
+    stroke="white"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+
+  <rect
+    x="112" y="84"
+    width="47" height="32"
+    rx="9"
+    fill="white"
+  />
+
+  <circle
+    cx="126" cy="100"
+    r="5"
+    fill="#059669"
+  />
+
+
+</svg>

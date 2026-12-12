@@ -1,0 +1,438 @@
+
+.expense-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.expense-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.expense-heading h2 {
+  margin-bottom: 7px;
+}
+
+.expense-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.positive {
+  color: #10b981;
+}
+
+.pending {
+  color: #f59e0b;
+}
+
+.finance-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--text);
+  outline: none;
+  min-width: 0;
+  font-size: 16px;
+}
+
+.finance-input:focus {
+  border-color: var(--accent);
+}
+
+.dark .finance-input {
+  color-scheme: dark;
+}
+
+.light .finance-input {
+  color-scheme: light;
+}
+
+.month-input {
+  width: auto;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.amount-input {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.primary-button,
+.secondary-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.primary-button {
+  border: 1px solid #059669;
+  background: #059669;
+  color: white;
+}
+
+.secondary-button {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.form-error {
+  color: #ef4444;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.transaction-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.filter-input {
+  width: auto;
+  max-width: 55%;
+  font-size: 13px;
+}
+
+.transaction-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.transaction-row:last-child {
+  border-bottom: none;
+}
+
+.transaction-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #10b98118;
+  color: var(--accent);
+  border-radius: 12px;
+}
+
+.transaction-details {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.transaction-details p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.transaction-details small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.transaction-amount {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.status-paid,
+.status-unpaid {
+  padding: 3px 7px;
+  border-radius: 5px;
+  font-size: 10px;
+}
+
+.status-paid {
+  background: #10b98118;
+  color: var(--accent);
+}
+
+.status-unpaid {
+  background: #f59e0b18;
+  color: #f59e0b;
+}
+
+.transaction-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.transaction-actions button {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  border-radius: 7px;
+  padding: 8px;
+  display: grid;
+  place-items: center;
+}
+
+.transaction-actions button:hover {
+  color: var(--accent);
+}
+
+.transaction-actions .delete-button:hover {
+  color: #ef4444;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--muted);
+  padding: 40px 10px;
+}
+
+.empty-state svg {
+  margin-bottom: 15px;
+}
+
+.empty-state p {
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+
+  .expense-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .expense-summary {
+    gap: 8px;
+  }
+
+  .expense-summary .stat-card {
+    padding: 12px 9px;
+  }
+
+  .expense-summary .stat-card h2 {
+    font-size: 18px;
+  }
+
+  .expense-summary .stat-card p {
+    font-size: 10px;
+  }
+
+  .form-grid {
+    gap: 12px;
+  }
+
+  .primary-button {
+    flex: 1;
+  }
+
+  .transaction-row {
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+
+  .transaction-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .transaction-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .transaction-actions button {
+    padding: 10px;
+  }
+}
+.success-message {
+  color: var(--accent);
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+/* Debt Tracker */
+
+.negative {
+  color: #ef4444;
+}
+
+.debt-filters {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.debt-card {
+  padding: 20px;
+  margin-top: 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.debt-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.debt-top .transaction-icon {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.debt-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 20px 0 8px;
+}
+
+.debt-progress {
+  height: 8px;
+  border-radius: 20px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.debt-progress > div {
+  height: 100%;
+  background: #10b981;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.debt-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.debt-buttons .primary-button,
+.debt-buttons .secondary-button {
+  font-size: 12px;
+  padding: 10px 14px;
+}
+
+.debt-buttons .transaction-actions {
+  margin-left: auto;
+  width: auto;
+}
+
+.repayment-form {
+  padding: 18px;
+  margin-top: 18px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 10px;
+}
+
+.repayment-history {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+}
+
+.repayment-history summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.repayment-history summary svg {
+  vertical-align: middle;
+  margin-right: 7px;
+}
+
+.repayment-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.repayment-row:last-child {
+  border-bottom: none;
+}
+
+.repayment-row p {
+  margin-top: 5px;
+}
+
+.repayment-row button {
+  padding: 8px;
+}
+
+@media (max-width: 768px) {
+
+  .debt-card {
+    padding: 14px;
+  }
+
+  .debt-buttons {
+    gap: 7px;
+  }
+
+  .debt-buttons .primary-button,
+  .debt-buttons .secondary-button {
+    padding: 10px;
+  }
+
+  .debt-buttons .transaction-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .repayment-form {
+    padding: 12px;
+  }
+
+  .repayment-form .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .debt-filters .finance-input {
+    font-size: 13px;
+  }
+}
